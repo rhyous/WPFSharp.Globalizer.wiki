@@ -1,20 +1,3 @@
-##NuGet##
-
-####Option 1 - Using the GUI in Visual Studio####
-Step 1 - Right click on your Visual Studio project and choose Manage NuGet Packages.
-Step 2 - Make sure Online is selected on the left.
-Step 3 - Search for WPFSharp.Globalizer.
-Step 4 - Click Install
-
-###Option 2 - Using Package Manager Console in Visual Studio###
-
-Step 1 - Run the following command i the Package Manager Console
-
-```
-install-package WPFSharp.Globalizer
-```
-
-##MSI##
 If you build it yourself, then you can install using an MSI. You would do this if you are releasing multiple projects with the same dll. Think of it like a runtime. If you have a suite of ten apps that use it, why include the dll ten time when you can install it once.
 
 Step 1 - Locate the MSI files in the build directory.
