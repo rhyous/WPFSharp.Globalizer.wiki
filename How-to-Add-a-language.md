@@ -1,4 +1,4 @@
-## How to Add a language ##
+##  ##
 
 A language implementation involves two files in the following folder structure:
 
